@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+        <!-- sample logback configuration file -->
+<configuration>
+    <import class="ch.qos.logback.core.ConsoleAppender"/>
+    <import class="ch.qos.logback.classic.encoder.PatternLayoutEncoder"/>
+    <import class="io.opentelemetry.instrumentation.logback.mdc.v1_0.OpenTelemetryAppender"/>
+
+    <appender name="Console" class="ConsoleAppender">
+        <encoder class="PatternLayoutEncoder">
+            <pattern>%cyan(%d{ISO8601}) %highlight(%-5level) trace=%X{trace_id} span=%X{span_id} [%blue(%t)] %logger{36} -  %msg%n%throwable</pattern>
+        </encoder>
+    </appender>
+
+    <appender name="OTEL" class="OpenTelemetryAppender">
+        <appender-ref ref="Console"/>
+    </appender>
+
+    <root level="info">
+        <appender-ref ref="OTEL"/>
+    </root>
+</configuration>

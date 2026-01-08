@@ -1,0 +1,64 @@
+Reusing configuration cache.
+> Task :utils:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :utils:processResources NO-SOURCE
+> Task :processResources UP-TO-DATE
+> Task :utils:compileKotlin UP-TO-DATE
+> Task :utils:compileJava NO-SOURCE
+> Task :utils:classes UP-TO-DATE
+> Task :utils:jar UP-TO-DATE
+> Task :compileJava FROM-CACHE
+> Task :classes UP-TO-DATE
+
+> Task :run
+00:18:37,975 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.5.22
+00:18:37,976 |-INFO in ch.qos.logback.classic.util.ContextInitializer@1c93084c - No custom configurators were discovered as a service.
+00:18:37,976 |-INFO in ch.qos.logback.classic.util.ContextInitializer@1c93084c - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+00:18:37,976 |-INFO in ch.qos.logback.classic.util.ContextInitializer@1c93084c - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+00:18:37,980 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+00:18:37,983 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [file:/Users/thejkaruneegar/Javalin-dagger-jdbi-postgres/build/resources/main/logback.xml]
+00:18:37,983 |-WARN in ch.qos.logback.classic.util.DefaultJoranConfigurator@6ef888f6 - Resource [logback.xml] occurs multiple times on the classpath.
+00:18:37,983 |-WARN in ch.qos.logback.classic.util.DefaultJoranConfigurator@6ef888f6 - Resource [logback.xml] occurs at [file:/Users/thejkaruneegar/Javalin-dagger-jdbi-postgres/build/resources/main/logback.xml]
+00:18:37,983 |-WARN in ch.qos.logback.classic.util.DefaultJoranConfigurator@6ef888f6 - Resource [logback.xml] occurs at [jar:file:/Users/thejkaruneegar/.gradle/caches/modules-2/files-2.1/io.javalin/javalin-bundle/6.7.0/7204497ba4301c828731536947f742295b339ead/javalin-bundle-6.7.0.jar!/logback.xml]
+00:18:38,045 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Main configuration file URL: file:/Users/thejkaruneegar/Javalin-dagger-jdbi-postgres/build/resources/main/logback.xml
+00:18:38,045 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - FileWatchList= {/Users/thejkaruneegar/Javalin-dagger-jdbi-postgres/build/resources/main/logback.xml}
+00:18:38,046 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - URLWatchList= {}
+00:18:38,048 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [Console]
+00:18:38,048 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+00:18:38,074 |-INFO in ch.qos.logback.core.ConsoleAppender[Console] - NOTE: Writing to the console can be slow. Try to avoid logging to the 
+00:18:38,074 |-INFO in ch.qos.logback.core.ConsoleAppender[Console] - console in production environments, especially in high volume systems.
+00:18:38,074 |-INFO in ch.qos.logback.core.ConsoleAppender[Console] - See also https://logback.qos.ch/codes.html#slowConsole
+00:18:38,074 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [OTEL]
+00:18:38,074 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [io.opentelemetry.instrumentation.logback.mdc.v1_0.OpenTelemetryAppender]
+00:18:38,075 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [Console] to io.opentelemetry.instrumentation.logback.mdc.v1_0.OpenTelemetryAppender[OTEL]
+00:18:38,076 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+00:18:38,076 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [OTEL] to Logger[ROOT]
+00:18:38,076 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@10e92f8f - End of configuration.
+00:18:38,076 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@7ce3cb8e - Registering current configuration as safe fallback point
+00:18:38,079 |-INFO in ch.qos.logback.classic.util.ContextInitializer@1c93084c - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 100 milliseconds. ExecutionStatus=DO_NOT_INVOKE_NEXT_IF_ANY
+
+[36m2026-01-08 00:18:38,098[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] io.avaje.config -  Loaded properties from [resource:application.yml] 
+[36m2026-01-08 00:18:38,110[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] com.tk.learn.Application -  Starting application on port 8080
+Hello World
+[36m2026-01-08 00:18:38,121[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] io.avaje.inject -  Wired beans in 6ms
+[36m2026-01-08 00:18:38,201[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] io.javalin.Javalin -  Starting Javalin ...
+[36m2026-01-08 00:18:38,202[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] org.eclipse.jetty.server.Server -  jetty-11.0.25; built: 2025-03-13T00:15:57.301Z; git: a2e9fae3ad8320f2a713d4fa29bba356a99d1295; jvm 23.0.2+7-jvmci-b01
+[36m2026-01-08 00:18:38,231[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] o.e.j.s.s.DefaultSessionIdManager -  Session workerName=node0
+[36m2026-01-08 00:18:38,237[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] o.e.j.server.handler.ContextHandler -  Started o.e.j.s.ServletContextHandler@435fb7b5{/api,null,AVAILABLE}
+[36m2026-01-08 00:18:38,247[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] o.e.jetty.server.AbstractConnector -  Started ServerConnector@52c3cb31{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+[36m2026-01-08 00:18:38,253[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] org.eclipse.jetty.server.Server -  Started Server@460ebd80{STARTING}[11.0.25,sto=0] @348ms
+[36m2026-01-08 00:18:38,253[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] io.javalin.Javalin -  
+       __                  ___           _____
+      / /___ __   ______ _/ (_)___      / ___/
+ __  / / __ `/ | / / __ `/ / / __ \    / __ \
+/ /_/ / /_/ /| |/ / /_/ / / / / / /   / /_/ /
+\____/\__,_/ |___/\__,_/_/_/_/ /_/    \____/
+
+       https://javalin.io/documentation
+
+[36m2026-01-08 00:18:38,254[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] io.javalin.Javalin -  Javalin started in 89ms \o/
+[36m2026-01-08 00:18:38,255[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] io.javalin.Javalin -  Listening on http://localhost:8080/api
+[36m2026-01-08 00:18:38,261[0;39m [34mINFO [0;39m trace= span= [[34mmain[0;39m] io.javalin.Javalin -  You are running Javalin 6.7.0 (released June 22, 2025. Your Javalin version is 199 days old. Consider checking for a newer version.).
+[36m2026-01-08 00:18:38,374[0;39m [39mDEBUG[0;39m trace= span= [[34mmain[0;39m] com.tk.learn.TestEndpoints -  Adding test endpoints
+[36m2026-01-08 00:19:07,515[0;39m [39mDEBUG[0;39m trace=f828c921580da9b2e7f3efe59a108e41 span=07edf3f712f9df83 [[34mJettyServerThreadPool-Virtual-11[0;39m] com.tk.learn.TestEndpoints -  Calling external service
+[36m2026-01-08 00:19:07,830[0;39m [39mDEBUG[0;39m trace=f828c921580da9b2e7f3efe59a108e41 span=07edf3f712f9df83 [[34mJettyServerThreadPool-Virtual-11[0;39m] com.tk.learn.TestEndpoints -  Got response from external service
+GET  /api/todos  took 324.6061 ms

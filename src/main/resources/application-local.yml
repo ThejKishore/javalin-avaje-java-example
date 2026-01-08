@@ -1,0 +1,6 @@
+javalin:
+  server:
+    port: 7002
+
+another:
+  greeting: "Hello from local config!"
